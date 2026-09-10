@@ -1,7 +1,13 @@
+import Api from "./Home/Api";
+import SearchBar from "./Home/SearchBar";
+import Navbar from "./Navbar";
+
 const App = () => {
   return(
     <div>
-      <h1 className="text-blue-400 text-6xl">Hello</h1>
+      <Navbar />
+      <SearchBar />
+      <Api />
     </div>
   )
 }
