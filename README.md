@@ -1,16 +1,77 @@
-# React + Vite
+# TV Show Search
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based TV show discovery application that allows users to search for TV shows, explore show details, and save their favourite shows using a third-party public API.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Search for TV shows.
+- Browse TV show search results.
+- View detailed information about shows.
+- Add shows to favourites.
+- Manage favourite shows.
+- Client-side navigation using React Router.
+- Responsive user interface styled with Tailwind CSS.
+- Third-party API integration to fetch TV show data.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Frontend
+- React 19
+- React DOM 19
+- React Router DOM 7
+- Tailwind CSS 4
+- Vite
 
-## Expanding the ESLint configuration
+Development Tools
+- ESLint
+- Vite React Plugin
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## API Integration
+
+The application uses a third-party public TV show API to retrieve show information and search results.
+
+No API key or environment variables are required.
+
+
+## Installation and Setup
+
+Clone the repository:
+
+```terminal
+git clone https://github.com/Hassan-Kaleem-Ullah/TV-Show-Search.git
+cd TV-Show-Search
+```
+
+Install dependencies:
+
+```terminal
+npm install
+```
+
+Start the development server:
+
+```terminal
+npm run dev
+```
+
+Open the local URL provided by Vite in your browser.
+
+## Production Build
+
+To create an optimized production build:
+
+```terminal
+npm run build
+```
+
+To preview the production build locally:
+
+```terminal
+npm run preview
+```
+
+## Author
+
+**Hassan Kaleem Ullah**
+
+[GitHub Profile](https://github.com/Hassan-Kaleem-Ullah)
